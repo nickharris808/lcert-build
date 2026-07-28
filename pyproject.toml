@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lcert-build"
+version = "1.0.0"
+description = "Produce LCERT-1 certificate bundles from your own analysis — the producer side of lcert-verify."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "nickharris808" }]
+keywords = ["certificate", "verification", "provenance", "reproducibility", "sarif"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = [
+  "lcert-verify @ git+https://github.com/nickharris808/lcert-verify@main",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/nickharris808/lcert-build"
+Verifier = "https://github.com/nickharris808/lcert-verify"
+Portfolio = "https://github.com/nickharris808/certified-oss"
+
+[project.scripts]
+lcert-build = "lcert_build.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

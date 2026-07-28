@@ -1,0 +1,7 @@
+lcert-build
+Copyright 2026 nickharris808
+
+Licensed under the Apache License, Version 2.0.
+
+This package produces certificate bundles from numbers supplied by the caller.
+It performs no numerical analysis of its own; see `lcert-build boundary`.
