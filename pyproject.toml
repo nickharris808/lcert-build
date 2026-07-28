@@ -21,7 +21,7 @@ classifiers = [
   "Topic :: Software Development :: Quality Assurance",
 ]
 dependencies = [
-  "lcert-verify @ git+https://github.com/nickharris808/lcert-verify@main",
+  "lcert-verify @ git+https://github.com/nickharris808/lcert-verify.git@main",
 ]
 
 [project.optional-dependencies]

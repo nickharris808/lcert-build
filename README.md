@@ -16,7 +16,7 @@ DRC, a model evaluation, a numerical bound of any kind — it can emit certifica
 ## Install
 
 ```bash
-pip install "lcert-build @ git+https://github.com/nickharris808/lcert-build@main"
+pip install "lcert-build @ git+https://github.com/nickharris808/lcert-build.git@main"
 ```
 
 Not on PyPI yet, so installs use a PEP 508 direct reference. It works today.
