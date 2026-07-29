@@ -3,7 +3,7 @@
 [![ci](https://github.com/nickharris808/lcert-build/actions/workflows/ci.yml/badge.svg)](https://github.com/nickharris808/lcert-build/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-Apache--2.0-blue)
 ![python](https://img.shields.io/badge/python-3.9+-blue)
-![tests](https://img.shields.io/badge/tests-85%20passing-brightgreen)
+![tests](https://img.shields.io/badge/tests-85%20tests-blue)
 
 **Produce certificates from your own analysis.** The rest of this toolkit checks
 certificates; this is the part that makes one.
