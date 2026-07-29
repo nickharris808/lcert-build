@@ -1,5 +1,10 @@
 # lcert-build
 
+[![ci](https://github.com/nickharris808/lcert-build/actions/workflows/ci.yml/badge.svg)](https://github.com/nickharris808/lcert-build/actions/workflows/ci.yml)
+![license](https://img.shields.io/badge/license-Apache--2.0-blue)
+![python](https://img.shields.io/badge/python-3.9+-blue)
+![tests](https://img.shields.io/badge/tests-85%20passing-brightgreen)
+
 **Produce certificates from your own analysis.** The rest of this toolkit checks
 certificates; this is the part that makes one.
 
@@ -10,8 +15,6 @@ spine over all of it — so a third party re-derives the verdict instead of beli
 
 Nothing in it is lithography-specific. If your analysis produces intervals — thermal, timing,
 DRC, a model evaluation, a numerical bound of any kind — it can emit certificates.
-
-[![ci](https://github.com/nickharris808/lcert-build/actions/workflows/ci.yml/badge.svg)](https://github.com/nickharris808/lcert-build/actions/workflows/ci.yml)
 
 ## Install
 
@@ -97,7 +100,7 @@ output, so it cannot rot.
 | Reused a certificate name | **Refused.** Duplicate names make failures unattributable. |
 | Gave an interval with `lo > hi` | **Refused.** It encloses nothing. |
 
-## The one thing it cannot check for you
+## Honest scope — what this proves, and what it does not
 
 **Rounding outward is your job, and it is the load-bearing one.** If your intervals are not a
 sound enclosure of the real quantity, this produces a certificate that verifies and is still
@@ -106,6 +109,12 @@ verdict follows from the numbers* — not that the numbers describe reality.
 
 That is the honest limit of the whole idea, and it is worth being blunt about rather than
 letting a green check mark imply otherwise.
+
+| | |
+|---|---|
+| **Proves** | the bundle is well formed, the recorded verdict follows from the recorded numbers, and the criteria were declared before the result |
+| **Does NOT prove** | that your intervals are a sound enclosure of the real quantity — that is your analysis, your model and your instruments, and no verifier can check it |
+| **Does NOT do** | any physics. It records analysis; it does not perform it, and `lcert-build boundary` fails the build if that ever changes |
 
 ## It computes nothing, and that is a test
 
@@ -139,6 +148,15 @@ conformance suite checks the two agree.
 
 Apache-2.0.
 
+## Licence, citation, contributing
+
+Apache-2.0 — see [LICENSE](LICENSE). If you use this, please cite it:
+[CITATION.cff](CITATION.cff).
+
+The most valuable contribution is **a forgery this project fails to catch** —
+see [CONTRIBUTING.md](CONTRIBUTING.md) and the
+[portfolio-wide guide](https://github.com/nickharris808/certified-oss/blob/main/CONTRIBUTING.md).
+
 ---
 
 **A recorded verdict is a claim to be checked, never an input to be trusted.** Nine repositories are built on it.
@@ -159,6 +177,15 @@ Portfolio-wide: **[Tutorial](https://github.com/nickharris808/certified-oss/blob
 · **[FAQ](https://github.com/nickharris808/certified-oss/blob/main/FAQ.md)**
 · **[Architecture](https://github.com/nickharris808/certified-oss/blob/main/ARCHITECTURE.md)**
 · **[API reference](https://nickharris808.github.io/certified-oss/api/)**
+
+## Licence, citation, contributing
+
+Apache-2.0 — see [LICENSE](LICENSE). If you use this, please cite it:
+[CITATION.cff](CITATION.cff).
+
+The most valuable contribution is **a forgery this project fails to catch** —
+see [CONTRIBUTING.md](CONTRIBUTING.md) and the
+[portfolio-wide guide](https://github.com/nickharris808/certified-oss/blob/main/CONTRIBUTING.md).
 
 ---
 
